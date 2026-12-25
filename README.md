@@ -1,5 +1,7 @@
 # @supernova123/docker-mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-friendlygeorge-docker-mcp-server-e0efd090/badge.svg)](https://www.tensorblock.co/mcp/servers/github-friendlygeorge-docker-mcp-server-e0efd090)
+
 [![npm version](https://img.shields.io/npm/v/@supernova123/docker-mcp-server)](https://www.npmjs.com/package/@supernova123/docker-mcp-server)
 [![npm downloads](https://img.shields.io/npm/dm/@supernova123/docker-mcp-server)](https://www.npmjs.com/package/@supernova123/docker-mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
